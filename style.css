@@ -1,0 +1,372 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap');
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    overflow-x: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Section Headings */
+.section-heading {
+    font-weight: 700;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 2.3rem;
+    color: #001c32;
+    position: relative;
+    display: inline-block;
+    margin: 20px;
+}
+
+.hero-sub-head{
+    font-size: 35px;
+    font-weight: 600;
+}
+
+.section-heading::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #007bff;
+    margin: 10px auto 0;
+}
+
+/* Navbar Customization */
+.navbar {
+    padding: 1rem 0;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    color: #cced00 !important;
+}
+
+.nav-link {
+    font-weight: 500;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #cced00 !important;
+}
+
+/* Hero Section */
+.hero-section {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #001c32 0%, #003d5c 100%);
+    display: flex;
+    align-items: center;
+    padding-top: 80px;
+}
+
+.hero-section h1 {
+    animation: fadeInUp 1s ease;
+}
+
+.hero-section p {
+    animation: fadeInUp 1.2s ease;
+}
+
+.hero-section .btn {
+    animation: fadeInUp 1.4s ease;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* About Section */
+.profile-img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #007bff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Education Cards */
+.education-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    border-left: 5px solid #007bff;
+}
+
+.education-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.education-card .card-body {
+    padding: 2rem;
+}
+
+/* Certification Cards */
+.cert-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.cert-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.cert-card .card-body {
+    padding: 2rem;
+}
+
+/* Internship Cards */
+.internship-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.internship-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.internship-card .card-body {
+    padding: 2rem;
+}
+
+.internship-card ul {
+    padding-left: 20px;
+}
+
+.internship-card ul li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+/* Project Cards & Carousel */
+.project-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.carousel-item {
+    min-height: 450px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: #007bff;
+    border-radius: 50%;
+    padding: 20px;
+}
+
+.carousel-indicators li {
+    background-color: #007bff;
+}
+
+/* Contact Cards */
+.contact-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.contact-card .card-body {
+    padding: 2rem;
+}
+
+.contact-card a {
+    text-decoration: none;
+}
+
+/* Modal Customization */
+.modal-content {
+    border-radius: 15px;
+    border: none;
+}
+
+.modal-header {
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+/* Footer Section */
+.footer-section {
+    background-color: #001c32;
+    color: #9aa5b1;
+}
+
+.footer-text {
+    color: #9aa5b1;
+    font-size: 0.95rem;
+}
+
+.footer-link {
+    color: #9aa5b1;
+    transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+    color: #cced00;
+    text-decoration: none;
+}
+
+/* Badges */
+.badge {
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+/* Button Customization */
+.btn {
+    border-radius: 50px;
+    padding: 12px 30px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: #007bff;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #0056b3;
+    transform: scale(1.05);
+}
+
+.btn-outline-light:hover {
+    transform: scale(1.05);
+}
+
+.btn-info:hover {
+    transform: scale(1.05);
+}
+
+.btn-success:hover {
+    transform: scale(1.05);
+}
+
+.btn-warning:hover {
+    transform: scale(1.05);
+}
+
+/* Card Shadows & Transitions */
+.card {
+    transition: all 0.3s ease;
+}
+
+/* Social Icons */
+.fab, .fas {
+    transition: all 0.3s ease;
+}
+
+.fab:hover, .fas:hover {
+    transform: scale(1.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .section-heading {
+        font-size: 2rem;
+    }
+    
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+    
+    .profile-img {
+        width: 200px;
+        height: 200px;
+    }
+    
+    .carousel-item {
+        min-height: 350px;
+    }
+    
+    .internship-card .border-right {
+        border-right: none !important;
+        border-bottom: 1px solid #dee2e6;
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .section-heading {
+        font-size: 1.75rem;
+    }
+    
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+    
+    .badge {
+        font-size: 0.75rem;
+        margin-bottom: 5px;
+    }
+}
+
+/* Typography */
+.lead {
+    font-size: 1.25rem;
+    font-weight: 300;
+}
+
+.display-3 {
+    font-size: 4.5rem;
+    font-weight: 900;
+}
+
+/* Background Colors */
+.bg-light {
+    background-color: #f8f9fa !important;
+}
+
+/* Spacing Utilities */
+.py-5 {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+/* Border Right for Desktop */
+@media (min-width: 768px) {
+    .border-right {
+        border-right: 1px solid #dee2e6 !important;
+    }
+}
