@@ -21,15 +21,18 @@ html {
     font-weight: 700;
     font-family: 'Courier New', Courier, monospace;
     font-size: 2.3rem;
-    color: #001c32;
     position: relative;
     display: inline-block;
     margin: 20px;
+    color: black;
 }
-
+.hero-head{
+    color: rgb(183, 75, 75);
+}
 .hero-sub-head{
     font-size: 35px;
-    font-weight: 600;
+    font-weight: 400;
+    
 }
 
 .section-heading::after {
@@ -37,7 +40,7 @@ html {
     display: block;
     width: 60px;
     height: 4px;
-    background: #007bff;
+    background: #8196ad;
     margin: 10px auto 0;
 }
 
@@ -50,7 +53,7 @@ html {
 
 .navbar-brand {
     font-size: 1.5rem;
-    color: #cced00 !important;
+    color: white;
 }
 
 .nav-link {
@@ -66,7 +69,7 @@ html {
 /* Hero Section */
 .hero-section {
     min-height: 100vh;
-    background: linear-gradient(135deg, #001c32 0%, #003d5c 100%);
+    background: linear-gradient(135deg, #6fb6ec 0%, #2dacec 100%);
     display: flex;
     align-items: center;
     padding-top: 80px;
